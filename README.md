@@ -8,4 +8,4 @@ pip install -r requirements.txt
 python train.py
 ```
 Prints device, parameter count, loss/perplexity every 250 steps, then generates sample text.
-Note your final val perplexity and GPU/CPU for your resume.
+
